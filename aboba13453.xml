@@ -12075,6 +12075,7 @@
     <string name="SpeechToTextTranscriptionsDeleted_one">%1$d local transcription deleted</string>
     <string name="SpeechToTextTranscriptionsDeleted_other">%1$d local transcriptions deleted</string>
     <string name="SpeechToTextDownload">download</string>
+    <string name="SpeechToTextSelect">select</string>
     <string name="SpeechToTextUpdate">update</string>
     <string name="SpeechToTextAccNotDownloaded">not downloaded</string>
     <string name="SpeechToTextAccDownloading">downloading, %1$d%%</string>
@@ -12106,7 +12107,7 @@
     <string name="SpeechToTextDownloadingModels">downloading models&#8230; %1$d / %2$d mb</string>
     <string name="SpeechToTextDownloadProgress">%1$d / %2$d mb</string>
     <string name="SpeechToTextDetecting">detecting&#8230;</string>
-    <string name="SpeechToTextNoText">no text recognized</string>
+    <string name="SpeechToTextNoText">no speech detected</string>
     <string name="SpeechToTextEnhance">enhance</string>
     <string name="SpeechToTextEnhancing">enhancing&#8230;</string>
     <string name="SpeechToTextApplyingStyle">%1$s&#8230;</string>
