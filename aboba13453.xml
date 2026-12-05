@@ -6832,8 +6832,8 @@
     <string name="TrashHintDrag">drag to delete</string>
     <string name="TrashHintRelease">release to delete</string>
     <string name="TextPlaceholder">add text</string>
-    <string name="StoryContainsStickers_one">this story contains stickers from **%d pack**.</string>
-    <string name="StoryContainsStickers_other">this story contains stickers from **%d packs**.</string>
+    <string name="StoryContainsStickers_one">this story contains stickers from **%d set**.</string>
+    <string name="StoryContainsStickers_other">this story contains stickers from **%d sets**.</string>
     <string name="StoryContainsStickersFrom">this story contains stickers from %s.</string>
     <string name="StoryContainsEmoji_other">this story contains emoji from **%d packs**.</string>
     <string name="StoryContainsEmojiFrom">this story contains emoji from %s.</string>
@@ -7643,7 +7643,7 @@
     <string name="GroupEmojiPack">group emoji pack</string>
     <string name="GroupEmoji">group emoji</string>
     <string name="GroupEmojiPackInfo">choose an emoji pack that will be available to all members within the group.</string>
-    <string name="GroupStickerPack">group sticker pack</string>
+    <string name="GroupStickerPack">group sticker set</string>
     <string name="GroupStickerPackInfo">you can choose a sticker set that will be shown to all group members.</string>
     <string name="ChannelEmojiStatus">channel emoji status</string>
     <string name="GroupEmojiStatus">group emoji status</string>
@@ -14737,7 +14737,7 @@
   <string name="PostSuggestionsPriceUpdated_many">un1 now accepts direct messages for %1$d stars</string>
   <string name="PremiumPreviewAppIcon2">additional app icons</string>
   <string name="PremiumPreviewReactionsDescription">additional animated reactions on messages, available only to premium subscribers.</string>
-  <string name="PremiumStickerToolteip">this pack contains premium stickers like this one.</string>
+  <string name="PremiumStickerToolteip">this set contains premium stickers like this one.</string>
   <string name="PremiumTierAnnualYears_zero">%d-year</string>
   <string name="PremiumTierAnnualYears_two">%d-year</string>
   <string name="PremiumTierAnnualYears_few">%d-year</string>
@@ -15446,10 +15446,10 @@
   <string name="StoryContainsEmoji_two">this story contains emoji from **%d packs**.</string>
   <string name="StoryContainsEmoji_few">this story contains emoji from **%d packs**.</string>
   <string name="StoryContainsEmoji_many">this story contains emoji from **%d packs**.</string>
-  <string name="StoryContainsStickers_zero">this story contains stickers from **%d packs**.</string>
-  <string name="StoryContainsStickers_two">this story contains stickers from **%d packs**.</string>
-  <string name="StoryContainsStickers_few">this story contains stickers from **%d packs**.</string>
-  <string name="StoryContainsStickers_many">this story contains stickers from **%d packs**.</string>
+  <string name="StoryContainsStickers_zero">this story contains stickers from **%d sets**.</string>
+  <string name="StoryContainsStickers_two">this story contains stickers from **%d sets**.</string>
+  <string name="StoryContainsStickers_few">this story contains stickers from **%d sets**.</string>
+  <string name="StoryContainsStickers_many">this story contains stickers from **%d sets**.</string>
   <string name="StoryContainsStickersEmoji_zero">this story contains emoji and stickers from **%d packs**.</string>
   <string name="StoryContainsStickersEmoji_two">this story contains emoji and stickers from **%d packs**.</string>
   <string name="StoryContainsStickersEmoji_few">this story contains emoji and stickers from **%d packs**.</string>
